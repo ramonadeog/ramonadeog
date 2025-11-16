@@ -1,7 +1,7 @@
-# RA — Signal Processing, Wireless Communications, and ML/AI
+# Ramoni Adeogun — Signal Processing, Wireless Communications, and ML/AI
 
 I work at the interface of signal processing, wireless communications, and machine learning.  
-My interests include channel estimation, MIMO/6G systems, optimization, learning-driven PHY/MAC design, and model-based deep learning.  
+My interests include channel modeling, estimation and prediction, MIMO/6G systems, optimization, learning-driven PHY/MAC/RRM design, and model-based deep learning.  
 This profile collects research code accompanying my papers and ongoing projects.
 
 ---
